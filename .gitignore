@@ -1,0 +1,6 @@
+# Le contenu des cours ne doit JAMAIS être publié ici (dépôt public) : il vit dans le Drive.
+SMC_contenu.json
+*.gs
+*.bundle
+.env
+*.key
