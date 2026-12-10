@@ -791,7 +791,7 @@ window.SMCCHAT=function(root,opt){opt=opt||{};const api=opt.api;let cur='',timer
 
 /* SMC by Stephen — plateforme (interface). PF_URL vide = mode test local (données dans ce navigateur). */
 (function(){
-const PF_URL='https://script.google.com/macros/s/AKfycbz60gRpTUKl8y5n3PUDGp4oowr-bOwLmawrS0SLI9UF1RYwQ3vh3L6EGI08LnXsYH0/exec';
+const PF_URL='https://script.google.com/macros/s/AKfycbxX8Pk8GaP3uT6K7Jkyb5u39bmth-kL10ejyfzWWFhnzhqEuhT5ho05VcDZx1rX0M3yMA/exec';
 const cwOK=()=>(U&&U.role==='coach'&&U.created&&Date.now()>U.created+(Number(TF&&TF.coach_test_days)||7)*864e5)?[]:((U&&U.cmpWant)||[]),$$=(s,r=document)=>[...r.querySelectorAll(s)],$=(s,r=document)=>r.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LSg=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},LSs=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const LVN={BG:'Beginner',IM:'Intermediate',AD:'Advanced',MG:'Management',OUT:'Boîte à outils'},LVS=Object.keys(LVN);

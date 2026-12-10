@@ -89,7 +89,7 @@ window.SMCCHAT=function(root,opt){opt=opt||{};const api=opt.api;let cur='',timer
  timer=setInterval(()=>{if(!root.isConnected){clearInterval(timer);return}load();list()},10000);return{stop:()=>clearInterval(timer)}};
 
 (function(){
-const API_URL='https://script.google.com/macros/s/AKfycbz60gRpTUKl8y5n3PUDGp4oowr-bOwLmawrS0SLI9UF1RYwQ3vh3L6EGI08LnXsYH0/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbxX8Pk8GaP3uT6K7Jkyb5u39bmth-kL10ejyfzWWFhnzhqEuhT5ho05VcDZx1rX0M3yMA/exec';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LSg=k=>{try{return localStorage.getItem(k)||''}catch(e){return''}},LSs=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}};
 const LVN={BG:'Beginner',IM:'Intermediate',AD:'Advanced',MG:'Management',OUT:'Boîte à outils'},LVS=Object.keys(LVN);
